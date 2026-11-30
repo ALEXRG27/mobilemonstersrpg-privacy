@@ -1,2 +1,2 @@
 # mobilemonstersrpg-privacy
-Public privacy policy for MobileMonstersRPG
+Public privacy policy and terms of service for Monstara: MobileMonstersRPG
