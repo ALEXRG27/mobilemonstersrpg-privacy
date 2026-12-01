@@ -216,7 +216,7 @@ pages["beginners-guide.html"] = page(
   <li>Save <strong>BURST</strong> for crowds and bosses.</li>
   <li>A mixed team – an attacker, a defender and a support pet – survives best. See <a href="companions.html">Companions</a>.</li>
   <li>Too hard? Go back one area, upgrade your gear at the forge or level your companions.</li>
-  <li>Monsters drop gear close to your level, so keep changing equipment as you level up. See <a href="equipment.html">Equipment</a>.</li>
+  <li>Monsters drop gear of their area's level, so keep moving to harder areas and changing equipment as you level up. See <a href="equipment.html">Equipment</a>.</li>
   <li>Break every <strong>Cursed Totem</strong> you find: totems free new companions and always drop good gear.</li>
   <li>Walk up to an NPC and a button appears: SHOP, FORGE, PETS, STYLE, TRAVEL, ENTER or HELP. Pip the Guide in Hearthwood opens the in-game Adventurer's Guide.</li>
   <li>Turn on <strong>SAVE WITH GOOGLE</strong> in OPTIONS to keep your progress if you change phones.</li>
@@ -259,14 +259,14 @@ pages["world-map.html"] = page(
 
 <h2>Special areas</h2>
 {table(["Area", "Levels", "How to enter"], [
-    ["The Infested Cave", "–", "Entrance beside Hearthwood. Glowmoss Tunnels, Fungal Hollow, Rootdeep Caverns and Abandoned Mines. See the <a href='quests.html#infested-cave'>quest</a>."],
+    ["The Infested Cave", "1–30", "Entrance beside Hearthwood. Glowmoss Tunnels, Fungal Hollow, Rootdeep Caverns and Abandoned Mines. See the <a href='quests.html#infested-cave'>quest</a>."],
     ["The Enchanted Manor", "36–40", "Door in the Blightwood Edge. See the <a href='quests.html#manor'>Manor quest</a>."],
     ["The Forgotten Labyrinth", "40–50", "Give 1 <strong>Labyrinth Key</strong> to Orrin the Keykeeper in the Sunken Ruins."],
     ["The Abyssal Labyrinth", "50–60", "Costs 1 <strong>Abyssal Key</strong>, via Orrin or Sera the Waykeeper."],
     ["Dragon Highlands", "60–84", "Give 1 <strong>Dragon Pass</strong> to Vorr the Dragonwarden at the Ember Camp. Dragon Camp, Emerald Verge, Scorched Plains, Crystal Reach and Dragon's Throne. Gear drops far more often here."],
-    ["The Frozen Infested Cave", "–", "Through a manor door in the Frostfall Fields. Frostbite Passage, Glacier Hollow, Frozen Catacombs and Frostbound Citadel."],
+    ["The Frozen Infested Cave", "84–100", "Through a manor door in the Frostfall Fields. Frostbite Passage, Glacier Hollow, Frozen Catacombs and Frostbound Citadel."],
 ], "")}
-<p>If you are defeated inside a realm, you revive at that realm's camp.</p>
+<p>If you are defeated in the Volcanic Realm, the Frozen Realm or the Dragon Highlands, you revive at that realm's camp. In the Labyrinths, the Infested Caves and the Enchanted Manor you revive in town.</p>
 
 <h2>NPCs</h2>
 {table(["NPC", "Role"], [
@@ -316,9 +316,9 @@ SKILL = [
 ]
 AREA_MON = [
     ("Whispering Glades", "mon-grassland-scavenger", "Grassland Scavenger, Moss Crab, Woodland Viper, Spore Slug, Spore Sprout"),
-    ("Mossy Hollow", "mon-jungle-tusk-moss", "Jungle Tusk Moss, Mycelium Brawler, Cavern Chomper, Lichen Serpent, Mycelium Serpent"),
+    ("Mossy Hollow", "mon-jungle-tusk-moss", "Jungle Tusk Moss, Mycelium Brawler, Cavern Chomper, Lichen Serpent, Mycelium Serpent, Moss Crab"),
     ("Elder Grove", "mon-ancient-root-golem", "Ancient Root Golem, Root-Seed Automa and the Mossy Hollow monsters"),
-    ("Sunken Ruins", "mon-ruin-stone-golem", "Ruin Stone Golem, Guardian Automa, Ancient Clockwork Automa, Bronze Ruin Golem"),
+    ("Sunken Ruins", "mon-ruin-stone-golem", "Ruin Stone Golem, Guardian Automa, Ancient Clockwork Automa, Bronze Ruin Golem, Ancient Root Golem, Root-Seed Automa, Cavern Chomper"),
     ("Blightwood", "mon-void-cat-alpha", "Ghoul, Ghoul Spitter, Skeleton Warrior, Dusk Phantom, Succubus, Nekro-Cat Minion, Moss Wraith, Hollow Specter, Void-Cat, Void-Cat Alpha, Void-Corrupted Sylph, Cursed Sentinel, Shadow-Automaton Assassin, Cyber-Demon Wyrm, Void Phoenix"),
     ("Volcanic Realm", "mon-magma-broodlord", "Fire Gargoyle, Lava Spider, Flamesword Skeleton, Blazing Skull, Soot Gargoyle, Magma Centipede, Ember Knight, Obsidian Ravager, Pyre Sentinel, Emberwing Fiend, Ashwing Warlock, Scorch Drake, Infernal Reaver, Inferno Cyclone, Flamebrand Knight, Ash Reaper, Horned Pit Fiend, Brimstone Harvester, Basalt Brute, Slag Warden, Ironhide Gargoyle, Magma Broodlord"),
     ("Frozen Realm", "mon-pale-wisp-fae", "Pale Wisp-Fae, Moss Sprite, Murk Axolotl, Ruin Golem, Skeleton Warrior, Tesla Sentry, Hollow Specter, Cursed Sentinel, Moss Wraith"),
@@ -353,7 +353,7 @@ pages["monsters.html"] = page(
 <div class="cards">{"".join(card(n, i, n, f"<p>{e(t)}</p>") for n, i, t in SKILL)}</div>
 
 <h2 id="totems">Cursed Totems</h2>
-<p>There are <strong>57 Cursed Totems</strong> in fixed places. A totem calls waves of monsters as it takes damage and comes back 60 seconds after you destroy it. Destroying a totem frees a companion you don't own yet, drops a piece of Rare-or-better gear and gives the area's <a href="companions.html#cores">Ascension Cores</a>.</p>
+<p>There are <strong>57 Cursed Totems</strong> in fixed places. A totem calls waves of monsters as it takes damage and comes back 60 seconds after you destroy it. Destroying a totem frees a companion you don't own yet, drops a piece of Rare-or-better gear of the area's level and, outside the Frozen Realm, gives the area's <a href="companions.html#cores">Ascension Cores</a>.</p>
 {table(["Area", "Totems"], [["Training Isle", "1 (Weak Cursed Totem)"], ["Mossy Hollow", "5"], ["Elder Grove", "2"], ["Sunken Ruins", "5"], ["Blightwood", "4"], ["Volcanic Realm", "30"], ["Frozen Realm", "3"], ["Abyssal Labyrinth", "3 (Abyss, Inferno, Rime)"], ["Dragon Highlands", "4"]])}
 <p>Roaming <strong>Elder Spirit</strong> totems (Elder Tree Spirit, Ruins, Magma and Frost) wander the world and do not come back once destroyed.</p>
 """,
@@ -362,7 +362,7 @@ pages["monsters.html"] = page(
 # ---- Companions
 PETS = [
     ("Sylvan Sprite", "sylvan-sprite", "Support", "Heal • Nature", "A forest fairy whose falling leaves close wounds.", "Mossy Hollow / Elder Grove"),
-    ("Starlight Kitty", "starlight-kitty", "Defender", "Shield • Light", "Its glittering wings fold into a shield of stars.", "Mossy Hollow / Elder Grove"),
+    ("Starlight Kitty", "starlight-kitty", "Shield", "Shield • Light", "Its glittering wings fold into a shield of stars.", "Mossy Hollow / Elder Grove"),
     ("Neco-Minion", "neco-minion", "Attacker", "Ranged • Neko", "A tin cat that fires heart-shaped bolts of love. Painful love.", "Mossy Hollow / Elder Grove"),
     ("Celestial Kitty", "celestial-kitty", "Support", "Heal • Light", "A winged cat that purrs starlight onto its friends.", "Later areas"),
     ("Arcane Familiar", "arcane-familiar", "Attacker", "Ranged • Arcane", "A spectral owl that looses volleys of arcane bolts.", "Later areas"),
@@ -391,7 +391,7 @@ pages["companions.html"] = page(
 <ul>
   <li>You start without companions. Each time you destroy a <a href="monsters.html#totems">Cursed Totem</a>, a random companion you don't own yet is freed – until you have all 8.</li>
   <li>The Weak Cursed Totem in the tutorial gives your first one.</li>
-  <li>Totems in Mossy Hollow and Elder Grove free the Sylvan Sprite, Starlight Kitty and Neco-Minion. Totems in the Sunken Ruins, the Blightwood and the Volcanic and Frozen Realms free the other five.</li>
+  <li>Totems in Mossy Hollow and Elder Grove free the Sylvan Sprite, Starlight Kitty and Neco-Minion. Totems in the Sunken Ruins, the Blightwood, the Abyssal Labyrinth, the Volcanic Realm, the Dragon Highlands and the Frozen Realm free the other five.</li>
   <li>Change your team with the <strong>TEAM</strong> button in town. Companions can also wear gear.</li>
 </ul>
 
@@ -420,9 +420,9 @@ pages["companions.html"] = page(
 # ---- Equipment
 SETS = [[1, "Solar Warden"], [5, "Thornheart Dryad"], [5, "World-Tree Guardian"], [10, "Divine Angel"], [15, "Radiant Seraph"], [17, "Infernal Knight"], [20, "Ember Warden"], [25, "Storm Mage"], [26, "Amber Wizard"], [28, "Verdant Guardian"], [30, "Abyssal Draconic"], [35, "Ashen Pyromancer"], [35, "Elderstag Druid"], [37, "Imperial Clockwork"], [38, "Bone Wraith"], [39, "Amethyst Sovereign"], [40, "Celestial Dragon"], [40, "Sunfire Mage"], [41, "Shadow Assassin"], [42, "Pyromancer"], [44, "Crimson Warlock"], [45, "Frostantler Wizard"], [50, "Wildwood Lion Mage"], [52, "Night Reaper"], [53, "Forest Druid"], [55, "Cinder Salamander Lord"], [55, "Glacier Warden"], [57, "Neko Slayer"], [57, "Stormdruid"], [60, "Azure Tempest Mage"], [60, "Celestial Dragon Angel"], [60, "Imperial Necromancer"], [60, "Nekro-Cat"], [61, "Spectral Archon"], [63, "Violet Archmage"], [65, "Chronos-Lord"], [65, "Duskwing Knight"], [65, "Tidecaller Lion Mage"], [67, "Sunfire Lich"], [69, "Crimson Warden"], [70, "Dark Necromancer"], [70, "Royal Frostdrake Wizard"], [71, "Sunflare Knight"], [73, "Ashen Lion Guardian"], [73, "Volcanic Emperor"], [75, "Gilded Assassin"], [75, "Infernal Brute"], [77, "Storm Valkyrie"], [79, "Storm Knight"], [80, "Bloodmane Lion Knight"], [81, "Arcane Archmage"], [81, "Stormwing Dragon Knight"], [83, "Lunar Arcanist"], [85, "Frostmancer"], [85, "Ice Mage"], [85, "Voidmane Lion Knight"], [87, "Azure Warden"], [89, "Crystal Mage"], [90, "Emberdrake Knight"], [91, "Frostguard Knight"], [93, "Silverwing Knight"], [95, "Celestial Wizard"], [95, "Sweetheart Neko"], [97, "Celestial Draconic"], [97, "Frozen Wyrm Lich"], [100, "Spirit Dragon Lord"]]
 assert len(SETS) == 66
-QUAL = [("Common", "#c9c9c9", "–"), ("Uncommon", "#5fd16b", "Green"), ("Rare", "#4f9dff", "Blue"),
-        ("Epic", "#b071ff", "Purple"), ("Legendary", "#f2b632", "Gold"), ("Mythic", "#e5484d", "Crimson"),
-        ("Ancient", "#5fd6d0", "Icy teal"), ("Divine", "#fff1b8", "Radiant white-gold")]
+QUAL = [("Common", "#f2f2f2", "–"), ("Uncommon", "#7ddc6a", "Green"), ("Rare", "#5fb8ff", "Blue"),
+        ("Epic", "#c77dff", "Purple"), ("Legendary", "#ffb347", "Gold"), ("Mythic", "#ff4d5e", "Crimson"),
+        ("Ancient", "#3ee6d8", "Icy teal"), ("Divine", "#fff0a8", "Radiant white-gold")]
 qual_rows = [[f'<span class="q" style="color:{c}">{n}</span>', g] for n, c, g in QUAL]
 pages["equipment.html"] = page(
     "equipment.html", "Equipment: all 66 sets, qualities, forging and transmutation",
@@ -439,7 +439,7 @@ pages["equipment.html"] = page(
 
 <h2 id="drops">How gear drops</h2>
 <ul>
-  <li>Monsters drop gear from about 10 levels below your level up to your level.</li>
+  <li>Monsters drop gear of their own level: from about 10 levels below the monster's level up to it.</li>
   <li>Elite monsters drop gear far more often than normal monsters.</li>
   <li>World bosses always drop 2 pieces; Cursed Totems always drop a Rare-or-better piece.</li>
   <li>Monsters drop up to Legendary. <strong>Mythic</strong> and better come from the forge, the Labyrinth bosses and, rarely, from totems.</li>
@@ -514,7 +514,7 @@ pages["quests.html"] = page(
     ["<span id='totem-hunt'>Totem Hunt</span>", "Destroy 3 different Cursed Totems in the Volcanic Realm.", "Dragon Pass", "Yes"],
     ["<span id='infested-cave'>Infested Cave</span>", "Defeat 1,500 monsters in a single visit.", "Legendary Infernal Knight set + 20 Forest Cores", "Yes"],
     ["Frozen Infested Cave", "Defeat 1,500 monsters in a single visit.", "Legendary Frozen Wyrm Lich set + 20 Abyssal Cores", "Yes"],
-    ["<span id='manor'>Enchanted Manor</span>", "Stand in each of the 4 ritual circles for 30 seconds while up to 300 Blightwood monsters attack, then defeat the Void Lord.", "Legendary Wildwood Lion Mage set (level 50) + 20 Dark Forest Cores", "Yes"],
+    ["<span id='manor'>Enchanted Manor</span>", "Stand in each of the 4 ritual circles for 30 seconds while 300 Blightwood monsters attack each circle, then defeat the Void Lord.", "Legendary Wildwood Lion Mage set (level 50) + 20 Dark Forest Cores", "Yes"],
     ["<span id='cataclysm'>CATACLYSM</span>", "Destroy each of the 3 Abyssal Labyrinth totems (Abyss, Inferno, Rime) 10 times and reach level 50.", "The CATACLYSM skill", "No"],
 ], "")}
 
@@ -550,7 +550,7 @@ FAQ = [
     ("What is Monstara?", f"{GAME} is a free action RPG for Android. You hunt monsters, free and evolve magical companions, collect gear and defeat world bosses on your way to level 100."),
     ("Are Monstara, MobileMonsters and Mobile Monsters RPG the same game?", f"Yes. The full name on Google Play is “{GAME}”. Players also call it Monstara, MobileMonsters, MobileMonstersRPG or Mobile Monsters RPG."),
     ("Is Monstara free? Does it have ads or in-app purchases?", "Monstara is free, with no ads and no in-app purchases."),
-    ("Can I play Monstara offline?", "Yes. The game saves on your phone and plays without an Internet connection. When you are online, an optional cloud save backs up your progress, and SAVE WITH GOOGLE links it to Google Play Games so you can continue on another phone."),
+    ("Can I play Monstara offline?", "Yes. The game saves on your phone and plays without an Internet connection. When you are online, a cloud save backs up your progress automatically (you can delete it in OPTIONS), and SAVE WITH GOOGLE links it to Google Play Games so you can continue on another phone."),
     ("Is Monstara on iPhone or PC?", "Monstara is currently available for Android on Google Play."),
     ("What is the max level?", "The level cap is 100. The Frozen Realm covers levels 84–100."),
     ("How do I get companions (pets)?", "Destroy Cursed Totems. Each one frees a random companion you don't own yet, until you have all 8."),
